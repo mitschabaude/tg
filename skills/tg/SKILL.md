@@ -19,7 +19,7 @@ npm install
 npm link
 ```
 
-Setup requires Node `>=23.6.0`, Python 3, and `uv`. `npm link` installs `tg` globally as a symlink to this checkout; keep the checkout in place.
+Setup requires Node `>=23.6.0`, Python 3.12 (pinned in `.python-version`), and `uv`. `npm link` installs `tg` globally as a symlink to this checkout; keep the checkout in place.
 
 ## Bootstrap
 

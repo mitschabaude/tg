@@ -10,7 +10,7 @@ Telegram read access for agents. Linux and Mac. No login dance.
 
 Just install the [skill](https://github.com/mitschabaude/tg/tree/main/skills/tg) and ask your agent about your TG messages!
 
-Requirements: Linux or Mac, git, Telegram Desktop, Node `>=23.6.0`, Python 3 with `uv`.
+Requirements: Linux or Mac, git, Telegram Desktop, Node `>=23.6.0`, Python 3.12 with `uv` (pinned in `.python-version`; `opentele` fails on Python 3.14).
 
 ## How it works
 
